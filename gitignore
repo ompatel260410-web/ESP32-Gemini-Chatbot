@@ -1,0 +1,35 @@
+# =============================
+#  ESP32 Gemini Chatbot
+#  .gitignore
+# =============================
+
+# ----- API Key Safety -----
+# If you ever move your key to a separate file — Git will never upload it
+secrets.h
+config.h
+api_keys.h
+
+# ----- Arduino Build Output -----
+# Generated when you compile — not needed on GitHub
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# ----- VS Code -----
+.vscode/
+
+# ----- Arduino IDE -----
+*.bak
+
+# ----- Windows Junk -----
+Thumbs.db
+Desktop.ini
+
+# ----- Mac Junk -----
+.DS_Store
+
+# ----- Temp Files -----
+*.tmp
+*.log
